@@ -2,7 +2,7 @@
 
 **custom** `object`
 ***
-Pass custom styling to other props, to change their default CSS.
+Pass custom styling to other props, in order to change their default CSS.
 
 works on the following props:
 * active
