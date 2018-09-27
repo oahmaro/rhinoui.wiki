@@ -15,7 +15,7 @@ works on the following props:
 * error
 * color
 
-custom prop can have control over focus, hover, and active state of other props. by simply assiging an object to a key with the name of that state.
+the custom prop can have control over focus, hover, and active state of other props. by simply assiging an object to a key with the name of that state.
 
 **active** `bool`
 ***
@@ -32,3 +32,23 @@ A button can be rendered without a background
 **primary** `bool`
 ***
 A button can be formatted to show a primary state.
+
+**secondary** `bool`
+***
+A button can be formatted to show a secondary state.
+
+**circular** `bool`
+***
+A button can be circular.
+
+**success** `bool`
+***
+A button can be formatted to show a success state.
+
+**warning** `bool`
+***
+A button can be formatted to show a warning state.
+
+**error** `bool`
+***
+A button can be formatted to show a error state.
