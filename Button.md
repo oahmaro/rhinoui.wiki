@@ -51,4 +51,9 @@ A button can be formatted to show a warning state.
 
 **error** `bool`
 ***
-A button can be formatted to show a error state.
+A button can be formatted to show an error state.
+
+**color** `string`
+***
+A button can have different colors.
+Enums: `red` `orange` `yellow` `olive` `green` `teal` `blue` `purple` `pink` `brown` `grey`
