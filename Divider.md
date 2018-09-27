@@ -22,7 +22,7 @@ Specify the width of the divider line.
 
 ## fontSize `number`
 Font can have a predefined size. 
-Enums: 'xxs' 'xs' 'sm' 'base' 'md' 'lg' 'xl' 'xxl'
+Enums: `xxs` `xs` `sm` `base` `md` `lg` `xl` `xxl`
 Or you can pass a normal CSS font-size value.
 
 ## lineColor `string`
