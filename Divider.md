@@ -21,7 +21,9 @@ Specify the width of the divider line. in case children were provided, the width
 Specify the width of the divider line.
 
 ## fontSize `number`
-Specify the font-size of the content.
+Font can have a predefined size. 
+Enums: 'xxs' 'xs' 'sm' 'base' 'md' 'lg' 'xl' 'xxl'
+Or you can pass a normal CSS font-size value.
 
 ## lineColor `string`
 Divider line can have a predefined color.
