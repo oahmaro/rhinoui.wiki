@@ -57,5 +57,7 @@ A button can be formatted to show an error state.
 
 **color** `string`
 ***
-A button can have different colors.
+A button can have different predefined colors.
 Enums: `red` `orange` `yellow` `olive` `green` `teal` `blue` `purple` `pink` `brown` `grey`
+
+Or you can pass a normal CSS color value.
