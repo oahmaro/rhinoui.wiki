@@ -20,7 +20,7 @@ Specify the width of the divider line. in case children were provided, the width
 ## height `number`
 Specify the width of the divider line.
 
-## fontSize `string` `number`
+## fontSize `string | number`
 Font can have a predefined size. 
 Enums: `xxs` `xs` `sm` `base` `md` `lg` `xl` `xxl`
 Or you can pass a normal CSS font-size value.
