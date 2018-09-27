@@ -19,3 +19,23 @@ Contents can have left and right padding applied to them.
 **width** `number`
 ***
 Specify the width of the divider line. in case children were provided, the width will be applied to both dividers.
+
+**height** `number`
+***
+Specify the width of the divider line.
+
+**fontSize** `number`
+***
+Specify the font-size of the content.
+
+**lineColor** `string`
+***
+Divider line can have a predefined color.
+Enums: `red` `orange` `yellow` `olive` `green` `teal` `blue` `purple` `pink` `brown` `grey`
+Or you can pass a normal CSS color value.
+
+**fontColor** `string`
+***
+Font can have a predefined color.
+Enums: `red` `orange` `yellow` `olive` `green` `teal` `blue` `purple` `pink` `brown` `grey`
+Or you can pass a normal CSS color value.
