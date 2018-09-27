@@ -18,4 +18,4 @@ Contents can have left and right padding applied to them.
 
 **width** `number`
 ***
-Specify the width of the divider line. in case content was provided, width will be applied to both dividers.
+Specify the width of the divider line. in case children were provided, the width will be applied to both dividers.
