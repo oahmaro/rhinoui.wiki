@@ -1,3 +1,5 @@
+A Button indicates a possible user action.
+
 ## Button Props
 
 **custom** `object`
