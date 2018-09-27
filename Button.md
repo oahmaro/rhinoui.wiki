@@ -2,6 +2,9 @@ A Button indicates a possible user action.
 
 # Button Props
 
+## children `node`
+Anything that can be rendered: numbers, strings, elements or an array can be passed to this prop.
+
 ## custom `object`
 Pass custom styling to other props, in order to change their default CSS.
 works on the following props:
