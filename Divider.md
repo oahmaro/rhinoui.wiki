@@ -1,41 +1,34 @@
 A divider visually segments content into groups.
 
-**children** `node`
-***
+# props
+
+## children `node`
 Passing children prop will create two dividers and place the passed children in between.
 
-**vertical** `bool`
-***
+## vertical `bool`
 Divider can segment content vertically.
 
-**hidden** `bool`
-***
+## hidden `bool`
 Divider can divide content without creating a dividing line.
 
-**padding** `number`
-***
+## padding `number`
 Contents can have left and right padding applied to them.
 
-**width** `number`
-***
+## width `number`
 Specify the width of the divider line. in case children were provided, the width will be applied to both dividers.
 
-**height** `number`
-***
+## height `number`
 Specify the width of the divider line.
 
-**fontSize** `number`
-***
+## fontSize `number`
 Specify the font-size of the content.
 
-**lineColor** `string`
-***
+## lineColor `string`
 Divider line can have a predefined color.
 Enums: `red` `orange` `yellow` `olive` `green` `teal` `blue` `purple` `pink` `brown` `grey`
 Or you can pass a normal CSS color value.
 
-**fontColor** `string`
-***
+## fontColor `string`
 Font can have a predefined color.
 Enums: `red` `orange` `yellow` `olive` `green` `teal` `blue` `purple` `pink` `brown` `grey`
 Or you can pass a normal CSS color value.
